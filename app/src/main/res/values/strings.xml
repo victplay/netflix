@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Netflix</string>
+    <string name="series">Séries</string>
+    <string name="minha_lista">Minha Lista</string>
+    <string name="filmes">Filmes</string>
+    <string name="empolgante">Empolgante</string>
+    <string name="suspense">Suspense</string>
+    <string name="mist_rio">Mistério</string>
+    <string name="assistir">Assistir</string>
+    <string name="minha_lista_caps">MINHA LISTA</string>
+    <string name="detalhes">DETALHES</string>
+    <string name="lancamento">Lançamento</string>
+</resources>

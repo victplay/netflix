@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Netflix</string>
+    <string name="series">Series</string>
+    <string name="empolgante">Exciting</string>
+    <string name="suspense">Thriller</string>
+    <string name="mist_rio">Mystery</string>
+    <string name="assistir">Watch</string>
+    <string name="minha_lista_caps">MY LIST</string>
+    <string name="minha_lista">My List</string>
+    <string name="detalhes">DETAILS</string>
+    <string name="lancamento">New Releases</string>
+    <string name="filmes">Movies</string>
+</resources>
